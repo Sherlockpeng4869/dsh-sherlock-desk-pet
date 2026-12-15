@@ -1,0 +1,51 @@
+{
+  "name": "dsh-sherlock-desk-pet",
+  "version": "3.4.0",
+  "description": "A Sherlock Holmes desktop pet for DeepSeek Harness: tweed deerstalker and Inverness cape, composer dock, balance query, and agent tool.",
+  "license": "MIT",
+  "author": "Sherlock Desk Pet contributors",
+  "type": "module",
+  "os": [
+    "win32"
+  ],
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "desktop-pet",
+    "sherlock"
+  ],
+  "homepage": "https://github.com/Sherlockpeng4869/dsh-sherlock-desk-pet#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sherlockpeng4869/dsh-sherlock-desk-pet.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Sherlockpeng4869/dsh-sherlock-desk-pet/issues"
+  },
+  "exports": {
+    ".": "./plugin/index.js",
+    "./client": "./plugin/client.js",
+    "./locale/*.json": "./plugin/locale/*.json",
+    "./icon": "./plugin/icon.png"
+  },
+  "files": [
+    "plugin/"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./plugin/cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
