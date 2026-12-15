@@ -1,0 +1,34 @@
+name: Materialize repository snapshot
+
+on:
+  push:
+    paths:
+      - dsh-sherlock-desk-pet-repository.zip
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Unpack the snapshot
+        run: |
+          set -e
+          if [ ! -f dsh-sherlock-desk-pet-repository.zip ]; then
+            echo "Snapshot not present; nothing to do."
+            exit 0
+          fi
+          unzip -o dsh-sherlock-desk-pet-repository.zip -d .
+          rm dsh-sherlock-desk-pet-repository.zip
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+          else
+            git commit -m "Publish Sherlock Desk Pet v3.4.0 source"
+            git push
+          fi
