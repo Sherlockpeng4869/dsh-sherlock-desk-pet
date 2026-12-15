@@ -1,0 +1,9 @@
+node_modules/
+.tmp/
+archive/
+*.log
+plugin/bin/settings.ini
+plugin/bin/instance.txt
+plugin/bin/petpid.txt
+plugin/bin/petcmd.txt
+dist/settings.ini

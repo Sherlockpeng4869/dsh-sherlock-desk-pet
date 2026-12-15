@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "夏洛克桌宠",
+    "description": "把《神探夏洛克》的脸和经典福尔摩斯装束（同料深色粗花呢猎鹿帽、Inverness 斗篷与葫芦烟斗）的桌面宠物带进 Harness。启用后自动在桌面召唤夏洛克，散步时会侧身迈步；会话输入框下方会出现一条控制栏，可以让他推理、查 Harness 余额、调整大小、收起或再次召唤。Agent 也能用 sherlock_pet 工具控制他。仅支持 Windows（.NET Framework 4.8）。停用插件会关闭桌宠；位置、大小与偏好保存在插件 bin/settings.ini。余额查询会读取本机 Harness 登录凭据（%DSH_HOME%/.credentials.yaml 或 %USERPROFILE%/.dsh/.credentials.yaml）并向 Harness 的 Platform 钱包接口发起 HTTPS 请求；凭据仅用于本次请求，不写入日志。系统 HTTPS 栈受限时会改用 Harness 自带 Python 运行时。"
+  }
+}

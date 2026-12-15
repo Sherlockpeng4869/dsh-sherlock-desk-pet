@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sherlock desk pet",
+    "description": "Brings a desktop Sherlock — the BBC Sherlock face in a matching dark tweed deerstalker, Inverness cape and calabash pipe — into DeepSeek Harness. Enabling the bundle summons him on the desktop; when he walks, he strolls sideways in profile. It also adds a small control bar under the composer: deduce, check the Harness balance, change size, hide or summon him. Agents can also control him with the sherlock_pet tool. Windows and .NET Framework 4.8 only. Disabling the bundle closes the pet; position, size and preferences stay in bin/settings.ini. A balance check reads the local Harness sign-in credential (%DSH_HOME%/.credentials.yaml or %USERPROFILE%/.dsh/.credentials.yaml) and makes an HTTPS request to Harness's Platform wallet endpoint; the credential is used only for that request and is never logged. When the system HTTPS stack is restricted it falls back to the Python runtime bundled with Harness."
+  }
+}

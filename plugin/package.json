@@ -1,0 +1,62 @@
+{
+  "name": "dsh-sherlock-desk-pet",
+  "version": "3.4.0",
+  "type": "module",
+  "description": "夏洛克桌宠：把穿猎鹿帽与粗花呢斗篷的桌宠夏洛克带进 DeepSeek Harness。",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.png",
+    "bin/SherlockPet.exe",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  },
+  "license": "MIT",
+  "author": "Sherlock Desk Pet contributors",
+  "os": [
+    "win32"
+  ],
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "desktop-pet",
+    "sherlock"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "homepage": "https://github.com/Sherlockpeng4869/dsh-sherlock-desk-pet#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Sherlockpeng4869/dsh-sherlock-desk-pet.git",
+    "directory": "plugin"
+  },
+  "bugs": {
+    "url": "https://github.com/Sherlockpeng4869/dsh-sherlock-desk-pet/issues"
+  }
+}
